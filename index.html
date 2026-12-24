@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#111a1e" />
+    <meta name="description" content="HTL Drive 3 – Fahrsimulator in Downtown Houston." />
+    <title>HTL Drive 3 – Downtown Houston</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="world" aria-label="3D-Stadt und Fahrsimulator"></canvas>
+
+    <header class="brand-panel">
+      <a class="brand" href="#" aria-label="HTL Drive 3">
+        <span class="brand-mark">H</span>
+        <span><strong>HTL <em>DRIVE 3</em></strong><small>CITY SIMULATOR</small></span>
+      </a>
+      <div id="load-status" class="load-status" role="status" aria-live="polite">Stadt wird geladen …</div>
+    </header>
+
+    <section class="hud" aria-label="Fahrzeugstatus">
+      <div class="speed-card">
+        <div class="speed-reading"><span id="speed">0</span><small>km/h</small></div>
+        <div class="gear-row"><span class="gear-label">GANG</span><strong id="gear">D</strong><span id="engine-state">MOTOR AN</span></div>
+      </div>
+      <canvas id="map" width="256" height="256" aria-label="Minikarte der Stadt"></canvas>
+      <div id="controls" class="controls">
+        <strong>FAHRSTEUERUNG</strong>
+        <span><kbd>W</kbd> / <kbd>↑</kbd> Gas</span>
+        <span><kbd>S</kbd> / <kbd>↓</kbd> Bremse / Rückwärts</span>
+        <span><kbd>A</kbd> <kbd>D</kbd> Lenken</span>
+        <span><kbd>Leertaste</kbd> Handbremse</span>
+        <span><kbd>Enter</kbd> Motor an/aus</span>
+        <span><kbd>C</kbd> Kamera · <kbd>N</kbd> Tag/Nacht</span>
+        <span><kbd>R</kbd> Zurücksetzen · Maus ziehen zum Umsehen</span>
+      </div>
+    </section>
+
+    <div id="loading" class="loading-screen">
+      <div class="loading-card">
+        <span class="eyebrow">HTL DRIVE 3</span>
+        <h1>Die Stadt wird vorbereitet</h1>
+        <p id="loading-message">Lade Straßen, Gebäude und Stadtobjekte …</p>
+        <div class="loading-track"><span id="loading-fill"></span></div>
+        <strong id="loading-count">0 %</strong>
+      </div>
+    </div>
+
+    <div id="error-screen" class="error-screen" hidden>
+      <div class="loading-card">
+        <span class="eyebrow">LADEFEHLER</span>
+        <h1>Die Stadt konnte nicht geladen werden</h1>
+        <p id="error-message"></p>
+        <p>Starte HTL Drive 3 mit <code>npm start</code> aus dem Ordner <code>HTL-Drive-3</code>.</p>
+      </div>
+    </div>
+
+    <script src="node_modules/three/build/three.min.js"></script>
+    <script src="node_modules/three/examples/js/loaders/GLTFLoader.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

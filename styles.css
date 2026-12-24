@@ -1,0 +1,62 @@
+:root {
+  color-scheme: dark;
+  font-family: "Avenir Next", "Segoe UI", Arial, sans-serif;
+  color: #edf3f1;
+  background: #10191d;
+  --panel: rgba(8, 17, 22, .88);
+  --line: rgba(208, 227, 221, .17);
+  --accent: #61c7b4;
+  --muted: #9cabad;
+}
+
+* { box-sizing: border-box; }
+html, body { width: 100%; height: 100%; min-width: 320px; margin: 0; overflow: hidden; }
+body { background: #10191d; }
+button, a { -webkit-tap-highlight-color: transparent; }
+[hidden] { display: none !important; }
+
+#world { position: fixed; inset: 0; display: block; width: 100%; height: 100%; }
+.brand-panel { position: fixed; top: max(16px, env(safe-area-inset-top)); left: 18px; z-index: 2; display: flex; align-items: center; gap: 18px; }
+.brand { display: inline-flex; align-items: center; gap: 11px; color: #edf3f1; text-decoration: none; }
+.brand-mark { width: 40px; height: 40px; display: grid; place-items: center; border: 1px solid rgba(97, 199, 180, .55); border-radius: 10px 4px; background: rgba(97, 199, 180, .15); color: var(--accent); font-size: 23px; font-weight: 800; }
+.brand strong { display: block; font-size: 15px; letter-spacing: .04em; }
+.brand em { color: var(--accent); font-style: normal; }
+.brand small { display: block; margin-top: 3px; color: var(--muted); font-size: 8px; font-weight: 700; letter-spacing: .18em; }
+.load-status { max-width: 38vw; overflow: hidden; color: #eff5f2; font-size: 11px; text-overflow: ellipsis; white-space: nowrap; text-shadow: 0 1px 5px #182125; }
+
+.hud { position: fixed; inset: 0; z-index: 1; pointer-events: none; }
+.speed-card, .controls, #map { position: absolute; border: 1px solid var(--line); border-radius: 7px; background: var(--panel); box-shadow: 0 10px 32px rgba(0,0,0,.2); backdrop-filter: blur(7px); }
+.speed-card { right: 18px; top: max(16px, env(safe-area-inset-top)); min-width: 154px; padding: 12px 16px; }
+.speed-reading { display: flex; align-items: baseline; justify-content: flex-end; gap: 7px; }
+#speed { color: var(--accent); font-size: 38px; font-weight: 800; letter-spacing: -.06em; line-height: 1; }
+.speed-reading small { color: var(--muted); font-size: 11px; }
+.gear-row { display: flex; align-items: center; gap: 10px; margin-top: 9px; border-top: 1px solid var(--line); padding-top: 8px; }
+.gear-label, #engine-state { color: var(--muted); font-size: 8px; font-weight: 700; letter-spacing: .12em; }
+#gear { color: #edf3f1; font-size: 14px; }
+#engine-state { margin-left: auto; color: var(--accent); }
+#map { width: 190px; height: 190px; left: 18px; bottom: max(18px, env(safe-area-inset-bottom)); padding: 0; }
+.controls { right: 18px; bottom: max(18px, env(safe-area-inset-bottom)); display: grid; gap: 7px; padding: 12px 14px; color: #d3dddb; font-size: 10px; line-height: 1.35; }
+.controls strong { margin-bottom: 2px; color: var(--accent); font-size: 8px; letter-spacing: .16em; }
+kbd { display: inline-block; min-width: 18px; border: 1px solid rgba(208,227,221,.25); border-radius: 3px; padding: 1px 4px; background: rgba(255,255,255,.07); color: #f5f7f6; font: inherit; text-align: center; }
+
+.loading-screen, .error-screen { position: fixed; inset: 0; z-index: 4; display: grid; place-items: center; padding: 20px; background: rgba(8, 15, 19, .45); backdrop-filter: blur(3px); }
+.loading-card { width: min(460px, 100%); border: 1px solid var(--line); border-radius: 9px; padding: 25px; background: rgba(9, 19, 23, .95); box-shadow: 0 24px 80px rgba(0,0,0,.4); }
+.eyebrow { color: var(--accent); font-size: 9px; font-weight: 800; letter-spacing: .18em; }
+.loading-card h1 { margin: 9px 0 12px; font-size: clamp(24px, 5vw, 34px); letter-spacing: -.04em; }
+.loading-card p { color: var(--muted); font-size: 12px; line-height: 1.6; }
+.loading-track { height: 6px; overflow: hidden; margin: 19px 0 8px; border-radius: 99px; background: rgba(255,255,255,.09); }
+.loading-track span { width: 0; height: 100%; display: block; border-radius: inherit; background: linear-gradient(90deg, #42a995, #77dbc8); transition: width .2s ease; }
+#loading-count { color: var(--accent); font-size: 11px; }
+.error-screen { z-index: 5; background: rgba(8,15,19,.88); }
+code { color: var(--accent); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+@media (max-width: 600px) {
+  .brand-panel { left: 10px; gap: 8px; }
+  .brand-mark { width: 34px; height: 34px; }
+  .brand strong { font-size: 12px; }
+  .load-status { max-width: 30vw; font-size: 9px; }
+  .speed-card { top: 60px; right: 10px; min-width: 115px; padding: 9px 11px; }
+  #speed { font-size: 30px; }
+  #map { width: 142px; height: 142px; left: 9px; bottom: 10px; }
+  .controls { right: 10px; bottom: 10px; max-width: calc(100% - 165px); gap: 5px; padding: 9px; font-size: 8px; }
+}

@@ -1,0 +1,697 @@
+{
+ "agro/areal_rio": {
+  "cnae": "08.10-0",
+  "padrao": null,
+  "conservacao": null
+ },
+ "agro/curral_leiteria": {
+  "cnae": "01.51-2",
+  "padrao": null,
+  "conservacao": null
+ },
+ "agro/granja_aves": {
+  "cnae": "01.55-5",
+  "padrao": null,
+  "conservacao": null
+ },
+ "agro/pedreira": {
+  "cnae": "08.10-0",
+  "padrao": null,
+  "conservacao": null
+ },
+ "agro/piscicultura": {
+  "cnae": "03.22-1",
+  "padrao": null,
+  "conservacao": null
+ },
+ "agro/sede_sitio": {
+  "cnae": null,
+  "padrao": "simples",
+  "conservacao": null
+ },
+ "agro/silos_graos": {
+  "cnae": "52.11-7",
+  "padrao": null,
+  "conservacao": null
+ },
+ "agro/viveiro_mudas": {
+  "cnae": "01.42-3",
+  "padrao": null,
+  "conservacao": null
+ },
+ "agua/barragem_subterranea": {
+  "cnae": "36.00-6",
+  "padrao": null,
+  "conservacao": null
+ },
+ "agua/bomba_agua": {
+  "cnae": "36.00-6",
+  "padrao": null,
+  "conservacao": null
+ },
+ "agua/caixa_dagua": {
+  "cnae": "36.00-6",
+  "padrao": null,
+  "conservacao": null
+ },
+ "agua/centro_controle_perdas": {
+  "cnae": "36.00-6",
+  "padrao": null,
+  "conservacao": null
+ },
+ "agua/centro_pesquisa_agua": {
+  "cnae": "72.10-0",
+  "padrao": null,
+  "conservacao": null
+ },
+ "agua/estacao_elevatoria": {
+  "cnae": "37.01-1",
+  "padrao": null,
+  "conservacao": null
+ },
+ "agua/estacao_filtragem": {
+  "cnae": "36.00-6",
+  "padrao": null,
+  "conservacao": null
+ },
+ "agua/estacao_monitoramento": {
+  "cnae": "36.00-6",
+  "padrao": null,
+  "conservacao": null
+ },
+ "agua/eta": {
+  "cnae": "36.00-6",
+  "padrao": null,
+  "conservacao": null
+ },
+ "agua/ete": {
+  "cnae": "37.01-1",
+  "padrao": null,
+  "conservacao": null
+ },
+ "agua/jardim_flutuante": {
+  "cnae": null,
+  "padrao": null,
+  "conservacao": null
+ },
+ "agua/monitor_qualidade_agua": {
+  "cnae": "36.00-6",
+  "padrao": null,
+  "conservacao": null
+ },
+ "agua/piscinao": {
+  "cnae": "37.01-1",
+  "padrao": null,
+  "conservacao": null
+ },
+ "agua/poco_artesiano": {
+  "cnae": "36.00-6",
+  "padrao": null,
+  "conservacao": null
+ },
+ "agua/reservatorio": {
+  "cnae": "36.00-6",
+  "padrao": null,
+  "conservacao": null
+ },
+ "agua/usina_dessalinizacao": {
+  "cnae": "36.00-6",
+  "padrao": null,
+  "conservacao": null
+ },
+ "agua/usina_reuso_agua": {
+  "cnae": "36.00-6",
+  "padrao": null,
+  "conservacao": null
+ },
+ "anexos/garagem_economica": {
+  "cnae": null,
+  "padrao": "economico",
+  "conservacao": null
+ },
+ "anexos/piscina_grande": {
+  "cnae": null,
+  "padrao": "alto",
+  "conservacao": null
+ },
+ "anexos/piscina_media": {
+  "cnae": null,
+  "padrao": "medio_alto",
+  "conservacao": null
+ },
+ "anexos/piscina_pequena": {
+  "cnae": null,
+  "padrao": "medio",
+  "conservacao": null
+ },
+ "anexos/quiosque_churrasqueira": {
+  "cnae": null,
+  "padrao": "medio",
+  "conservacao": null
+ },
+ "anexos/telheiro_madeira": {
+  "cnae": null,
+  "padrao": "simples",
+  "conservacao": null
+ },
+ "comercial/banco": {
+  "cnae": "64.22-1",
+  "padrao": null,
+  "conservacao": null
+ },
+ "comercial/escritorio": {
+  "cnae": "70.10-7",
+  "padrao": null,
+  "conservacao": null
+ },
+ "comercial/feira_livre": {
+  "cnae": "47.24-5",
+  "padrao": null,
+  "conservacao": null
+ },
+ "comercial/galeria_salas": {
+  "cnae": null,
+  "padrao": "medio",
+  "conservacao": null
+ },
+ "comercial/hotel": {
+  "cnae": "55.10-8",
+  "padrao": null,
+  "conservacao": null
+ },
+ "comercial/loja_esquina": {
+  "cnae": "47.89-0",
+  "padrao": null,
+  "conservacao": null
+ },
+ "comercial/loja_simples": {
+  "cnae": null,
+  "padrao": "simples",
+  "conservacao": null
+ },
+ "comercial/mercado": {
+  "cnae": "47.12-1",
+  "padrao": null,
+  "conservacao": null
+ },
+ "comercial/posto_combustivel": {
+  "cnae": "47.31-8",
+  "padrao": null,
+  "conservacao": null
+ },
+ "comercial/posto_recarga": {
+  "cnae": "47.31-8",
+  "padrao": null,
+  "conservacao": null
+ },
+ "comercial/predio_misto": {
+  "cnae": null,
+  "padrao": "simples",
+  "conservacao": null
+ },
+ "comercial/restaurante": {
+  "cnae": "56.11-2",
+  "padrao": null,
+  "conservacao": null
+ },
+ "comercial/shopping": {
+  "cnae": "68.10-2",
+  "padrao": null,
+  "conservacao": null
+ },
+ "energia/biodigestor": {
+  "cnae": "35.11-5",
+  "padrao": null,
+  "conservacao": null
+ },
+ "energia/estacao_gas": {
+  "cnae": "35.20-4",
+  "padrao": null,
+  "conservacao": null
+ },
+ "energia/hidreletrica": {
+  "cnae": "35.11-5",
+  "padrao": null,
+  "conservacao": null
+ },
+ "energia/parque_eolico": {
+  "cnae": "35.11-5",
+  "padrao": null,
+  "conservacao": null
+ },
+ "energia/subestacao": {
+  "cnae": "35.14-0",
+  "padrao": null,
+  "conservacao": null
+ },
+ "energia/termeletrica": {
+  "cnae": "35.11-5",
+  "padrao": null,
+  "conservacao": null
+ },
+ "energia/torre_celular": {
+  "cnae": "61.20-5",
+  "padrao": null,
+  "conservacao": null
+ },
+ "energia/torre_transmissao": {
+  "cnae": "35.12-3",
+  "padrao": null,
+  "conservacao": null
+ },
+ "energia/usina_biomassa": {
+  "cnae": "35.11-5",
+  "padrao": null,
+  "conservacao": null
+ },
+ "energia/usina_cana": {
+  "cnae": "19.31-4",
+  "padrao": null,
+  "conservacao": null
+ },
+ "energia/usina_carvao": {
+  "cnae": "35.11-5",
+  "padrao": null,
+  "conservacao": null
+ },
+ "energia/usina_mare": {
+  "cnae": "35.11-5",
+  "padrao": null,
+  "conservacao": null
+ },
+ "energia/usina_nuclear": {
+  "cnae": "35.11-5",
+  "padrao": null,
+  "conservacao": null
+ },
+ "energia/usina_solar": {
+  "cnae": "35.11-5",
+  "padrao": null,
+  "conservacao": null
+ },
+ "industrial/alambique": {
+  "cnae": "11.11-9",
+  "padrao": null,
+  "conservacao": null
+ },
+ "industrial/canteiro_obras": {
+  "cnae": "41.20-4",
+  "padrao": null,
+  "conservacao": null
+ },
+ "industrial/canteiro_obras_grande": {
+  "cnae": "41.20-4",
+  "padrao": null,
+  "conservacao": null
+ },
+ "industrial/galpao": {
+  "cnae": "52.11-7",
+  "padrao": null,
+  "conservacao": null
+ },
+ "industrial/galpao_chapa": {
+  "cnae": null,
+  "padrao": "economico",
+  "conservacao": null
+ },
+ "industrial/marmoraria": {
+  "cnae": "23.91-5",
+  "padrao": null,
+  "conservacao": null
+ },
+ "industrial/oficina": {
+  "cnae": "45.20-0",
+  "padrao": null,
+  "conservacao": null
+ },
+ "industrial/olaria": {
+  "cnae": "23.42-7",
+  "padrao": null,
+  "conservacao": null
+ },
+ "industrial/pavilhao_arco": {
+  "cnae": null,
+  "padrao": "simples",
+  "conservacao": null
+ },
+ "industrial/pavilhao_vidro": {
+  "cnae": null,
+  "padrao": "medio",
+  "conservacao": null
+ },
+ "industrial/porto": {
+  "cnae": "52.31-1",
+  "padrao": null,
+  "conservacao": null
+ },
+ "industrial/serraria": {
+  "cnae": "16.10-2",
+  "padrao": null,
+  "conservacao": null
+ },
+ "industrial/torrefacao_cafe": {
+  "cnae": "10.81-3",
+  "padrao": null,
+  "conservacao": null
+ },
+ "lazer/camping": {
+  "cnae": "55.90-6",
+  "padrao": null,
+  "conservacao": null
+ },
+ "lazer/campo_varzea": {
+  "cnae": "93.11-5",
+  "padrao": null,
+  "conservacao": null
+ },
+ "lazer/clube": {
+  "cnae": "93.12-3",
+  "padrao": null,
+  "conservacao": null
+ },
+ "lazer/estadio": {
+  "cnae": "93.11-5",
+  "padrao": null,
+  "conservacao": null
+ },
+ "lazer/parque_diversoes": {
+  "cnae": "93.21-2",
+  "padrao": null,
+  "conservacao": null
+ },
+ "mobiliario/poste_energia": {
+  "cnae": null,
+  "padrao": null,
+  "conservacao": null
+ },
+ "parques/parede_verde": {
+  "cnae": null,
+  "padrao": null,
+  "conservacao": null
+ },
+ "parques/parque_linear": {
+  "cnae": null,
+  "padrao": null,
+  "conservacao": null
+ },
+ "parques/telhado_verde": {
+  "cnae": null,
+  "padrao": null,
+  "conservacao": null
+ },
+ "publicos/biblioteca": {
+  "cnae": "91.01-5",
+  "padrao": null,
+  "conservacao": null
+ },
+ "publicos/bombeiros": {
+  "cnae": "84.24-8",
+  "padrao": null,
+  "conservacao": null
+ },
+ "publicos/cemiterio": {
+  "cnae": "96.03-3",
+  "padrao": null,
+  "conservacao": null
+ },
+ "publicos/centro_pesquisa": {
+  "cnae": "72.10-0",
+  "padrao": null,
+  "conservacao": null
+ },
+ "publicos/centro_tecnologia": {
+  "cnae": "72.10-0",
+  "padrao": null,
+  "conservacao": null
+ },
+ "publicos/escola": {
+  "cnae": "85.13-9",
+  "padrao": null,
+  "conservacao": null
+ },
+ "publicos/hospital": {
+  "cnae": "86.10-1",
+  "padrao": null,
+  "conservacao": null
+ },
+ "publicos/igreja_matriz": {
+  "cnae": "94.91-0",
+  "padrao": null,
+  "conservacao": null
+ },
+ "publicos/monumento": {
+  "cnae": "91.02-3",
+  "padrao": null,
+  "conservacao": null
+ },
+ "publicos/museu": {
+  "cnae": "91.02-3",
+  "padrao": null,
+  "conservacao": null
+ },
+ "publicos/policia": {
+  "cnae": "84.24-8",
+  "padrao": null,
+  "conservacao": null
+ },
+ "publicos/posto_saude": {
+  "cnae": "86.30-5",
+  "padrao": null,
+  "conservacao": null
+ },
+ "publicos/prefeitura": {
+  "cnae": "84.11-6",
+  "padrao": null,
+  "conservacao": null
+ },
+ "publicos/universidade": {
+  "cnae": "85.31-7",
+  "padrao": null,
+  "conservacao": null
+ },
+ "residencial/casa_alto_padrao": {
+  "cnae": null,
+  "padrao": "alto",
+  "conservacao": null
+ },
+ "residencial/casa_economica": {
+  "cnae": null,
+  "padrao": "economico",
+  "conservacao": null
+ },
+ "residencial/casa_encosta": {
+  "cnae": null,
+  "padrao": "simples",
+  "conservacao": null
+ },
+ "residencial/casa_madeira_sul": {
+  "cnae": null,
+  "padrao": "simples",
+  "conservacao": null
+ },
+ "residencial/casa_media": {
+  "cnae": null,
+  "padrao": "medio",
+  "conservacao": null
+ },
+ "residencial/casa_medio_alta": {
+  "cnae": null,
+  "padrao": "medio_alto",
+  "conservacao": null
+ },
+ "residencial/casa_simples": {
+  "cnae": null,
+  "padrao": "simples",
+  "conservacao": null
+ },
+ "residencial/casa_simples_b": {
+  "cnae": null,
+  "padrao": "simples",
+  "conservacao": null
+ },
+ "residencial/casa_simples_c": {
+  "cnae": null,
+  "padrao": "simples",
+  "conservacao": null
+ },
+ "residencial/casa_simples_precario": {
+  "cnae": null,
+  "padrao": "simples",
+  "conservacao": "precario"
+ },
+ "residencial/casa_simples_regular": {
+  "cnae": null,
+  "padrao": "simples",
+  "conservacao": "regular"
+ },
+ "residencial/casa_sobrado": {
+  "cnae": null,
+  "padrao": "medio_alto",
+  "conservacao": null
+ },
+ "residencial/casa_sotao": {
+  "cnae": null,
+  "padrao": "medio",
+  "conservacao": null
+ },
+ "residencial/casa_terraco": {
+  "cnae": null,
+  "padrao": "medio",
+  "conservacao": null
+ },
+ "residencial/casas_comunidade": {
+  "cnae": null,
+  "padrao": "economico",
+  "conservacao": null
+ },
+ "residencial/casas_geminadas": {
+  "cnae": null,
+  "padrao": "simples",
+  "conservacao": null
+ },
+ "residencial/casas_geminadas_b": {
+  "cnae": null,
+  "padrao": "simples",
+  "conservacao": null
+ },
+ "residencial/casas_geminadas_precario": {
+  "cnae": null,
+  "padrao": "simples",
+  "conservacao": "precario"
+ },
+ "residencial/casas_geminadas_regular": {
+  "cnae": null,
+  "padrao": "simples",
+  "conservacao": "regular"
+ },
+ "residencial/condominio_guarita": {
+  "cnae": null,
+  "padrao": "medio_alto",
+  "conservacao": null
+ },
+ "residencial/conjunto_habitacional": {
+  "cnae": null,
+  "padrao": "economico",
+  "conservacao": null
+ },
+ "residencial/palafitas": {
+  "cnae": null,
+  "padrao": "economico",
+  "conservacao": null
+ },
+ "residencial/predio_alto": {
+  "cnae": null,
+  "padrao": "medio",
+  "conservacao": null
+ },
+ "residencial/predio_apartamentos": {
+  "cnae": null,
+  "padrao": "medio",
+  "conservacao": null
+ },
+ "residencial/predio_apartamentos_precario": {
+  "cnae": null,
+  "padrao": "medio",
+  "conservacao": "precario"
+ },
+ "residencial/predio_apartamentos_regular": {
+  "cnae": null,
+  "padrao": "medio",
+  "conservacao": "regular"
+ },
+ "residencial/predio_economico": {
+  "cnae": null,
+  "padrao": "economico",
+  "conservacao": null
+ },
+ "residuos/aterro_sanitario": {
+  "cnae": "38.21-1",
+  "padrao": null,
+  "conservacao": null
+ },
+ "residuos/cooperativa_reciclagem": {
+  "cnae": "38.39-4",
+  "padrao": null,
+  "conservacao": null
+ },
+ "residuos/ferro_velho": {
+  "cnae": "38.31-9",
+  "padrao": null,
+  "conservacao": null
+ },
+ "residuos/lixao": {
+  "cnae": "38.21-1",
+  "padrao": null,
+  "conservacao": "precario"
+ },
+ "residuos/patio_compostagem": {
+  "cnae": "38.39-4",
+  "padrao": null,
+  "conservacao": null
+ },
+ "residuos/ponto_coleta": {
+  "cnae": "38.11-4",
+  "padrao": null,
+  "conservacao": null
+ },
+ "ruas/avenida_canteiro": {
+  "cnae": null,
+  "padrao": null,
+  "conservacao": null
+ },
+ "ruas/ciclovia": {
+  "cnae": null,
+  "padrao": null,
+  "conservacao": null
+ },
+ "ruas/passagem_nivel": {
+  "cnae": null,
+  "padrao": null,
+  "conservacao": null
+ },
+ "ruas/ponte_terra": {
+  "cnae": null,
+  "padrao": null,
+  "conservacao": null
+ },
+ "ruas/praca_pedagio": {
+  "cnae": "52.21-4",
+  "padrao": null,
+  "conservacao": null
+ },
+ "ruas/rotatoria": {
+  "cnae": null,
+  "padrao": null,
+  "conservacao": null
+ },
+ "ruas/transicao_asfalto_terra": {
+  "cnae": null,
+  "padrao": null,
+  "conservacao": null
+ },
+ "ruas/trilho_curva": {
+  "cnae": null,
+  "padrao": null,
+  "conservacao": null
+ },
+ "ruas/trilho_reta": {
+  "cnae": null,
+  "padrao": null,
+  "conservacao": null
+ },
+ "transporte/aeroporto": {
+  "cnae": "52.40-1",
+  "padrao": null,
+  "conservacao": null
+ },
+ "transporte/estacao_trem": {
+  "cnae": "52.22-2",
+  "padrao": null,
+  "conservacao": null
+ },
+ "transporte/rodoviaria": {
+  "cnae": "52.22-2",
+  "padrao": null,
+  "conservacao": null
+ }
+}
